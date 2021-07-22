@@ -19,8 +19,8 @@ import {
 } from "@material-ui/core";
 
 import { useStyles } from "../../utils";
-import ChatIcon from "@material-ui/icons/Chat";
-import RateReviewIcon from "@material-ui/icons/RateReview";
+import FolderIcon from "@material-ui/icons/Folder";
+import CreateNewFolderIcon from '@material-ui/icons/CreateNewFolder';
 import ListItem from "@material-ui/core/ListItem";
 import ListItemText from "@material-ui/core/ListItemText";
 import CloseIcon from "@material-ui/icons/Close";
@@ -28,6 +28,7 @@ import CloseIcon from "@material-ui/icons/Close";
 import LegalCaseForm from "../../components/legalCase/form";
 
 import { createLegalCase } from "../../api";
+import { CreateNewFolder } from "@material-ui/icons";
 
 type RouteParams = { id: string };
 
@@ -109,7 +110,7 @@ const Page = () => {
             alignItems="center"
           >
             <Grid item>
-              <ChatIcon color="primary" style={{ display: "flex" }} />
+              <FolderIcon color="primary" style={{ display: "flex" }} />
             </Grid>
             <Grid item style={{ flexGrow: 1 }}>
               <Typography variant="h6">{i18n.t("New case")}</Typography>
@@ -133,7 +134,7 @@ const Page = () => {
                 className={classes.canBeFab}
                 color="primary"
                 variant="contained"
-                startIcon={<RateReviewIcon />}
+                startIcon={<CreateNewFolderIcon />}
                 type="submit"
               >
                 {i18n.t("Save case")}
